@@ -1,0 +1,45 @@
+xrun: 23.09-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun	23.09-s013: Started on May 06, 2026 at 11:44:27 -03
+xrun
+	multiplexor.v
+	multiplexor_test.v
+Recompiling... reason: file './multiplexor.v' is newer than expected.
+	expected: Wed May  6 11:41:30 2026
+	actual:   Wed May  6 11:44:25 2026
+file: multiplexor.v
+	module worklib.multiplexor:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		multiplexor_test
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.multiplexor:v <0x595d3492>
+			streams:   2, words:   397
+		worklib.multiplexor_test:v <0x74ae3a90>
+			streams:   5, words:  6759
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           5       5
+		Scalar wires:        1       -
+		Vectored wires:      3       -
+		Always blocks:       1       1
+		Initial blocks:      1       1
+		Pseudo assignments:  3       -
+	Writing initial simulation snapshot: worklib.multiplexor_test:v
+Loading snapshot worklib.multiplexor_test:v .................... Done
+xcelium> source /home/tools/cadence/installs/XCELIUM2309/tools/xcelium/files/xmsimrc
+xcelium> run
+At time 1 sel=0 in0=10101 in1=00000, mux_out=10101
+At time 2 sel=0 in0=01010 in1=00000, mux_out=01010
+At time 3 sel=1 in0=00000 in1=10101, mux_out=10101
+At time 4 sel=1 in0=00000 in1=01010, mux_out=01010
+TEST PASSED
+Simulation complete via $finish(1) at time 4 NS + 0
+./multiplexor_test.v:43     $finish;
+xcelium> exit
+TOOL:	xrun	23.09-s013: Exiting on May 06, 2026 at 11:44:30 -03  (total: 00:00:03)

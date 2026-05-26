@@ -1,0 +1,27 @@
+xrun: 23.09-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun	23.09-s013: Started on May 08, 2026 at 18:53:30 -03
+xrun
+	-f filelist.txt
+		alu.v
+		alu.v
+	-access rwc
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		alu
+	Building instance overlay tables: .................... Done
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		         Instances  Unique
+		Modules:         1       1
+		Registers:       2       2
+		Vectored wires:  3       -
+		Always blocks:   1       1
+	Writing initial simulation snapshot: worklib.alu:v
+Loading snapshot worklib.alu:v .................... Done
+xcelium> source /home/tools/cadence/installs/XCELIUM2309/tools/xcelium/files/xmsimrc
+xcelium> run
+xmsim: *W,RNQUIE: Simulation is complete.
+xcelium> exit
+TOOL:	xrun	23.09-s013: Exiting on May 08, 2026 at 18:53:30 -03  (total: 00:00:00)

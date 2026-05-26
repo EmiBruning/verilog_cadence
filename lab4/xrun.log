@@ -1,0 +1,42 @@
+xrun: 23.09-s013: (c) Copyright 1995-2024 Cadence Design Systems, Inc.
+TOOL:	xrun	23.09-s013: Started on May 06, 2026 at 12:31:11 -03
+xrun
+	driver.v
+	driver_test.v
+Recompiling... reason: file './driver.v' is newer than expected.
+	expected: Wed May  6 12:29:30 2026
+	actual:   Wed May  6 12:31:09 2026
+file: driver.v
+	module worklib.driver:v
+		errors: 0, warnings: 0
+		Caching library 'worklib' ....... Done
+	Elaborating the design hierarchy:
+	Top level design units:
+		driver_test
+	Building instance overlay tables: .................... Done
+	Generating native compiled code:
+		worklib.driver:v <0x34d595b9>
+			streams:   1, words:   256
+	Building instance specific data structures.
+	Loading native compiled code:     .................... Done
+	Design hierarchy summary:
+		             Instances  Unique
+		Modules:             2       2
+		Registers:           4       4
+		Scalar wires:        1       -
+		Vectored wires:      2       -
+		Always blocks:       1       1
+		Initial blocks:      1       1
+		Pseudo assignments:  2       -
+	Writing initial simulation snapshot: worklib.driver_test:v
+Loading snapshot worklib.driver_test:v .................... Done
+xcelium> source /home/tools/cadence/installs/XCELIUM2309/tools/xcelium/files/xmsimrc
+xcelium> run
+At time 1 data_en=0 data_in=xxxxxxxx data_out=zzzzzzzz
+At time 2 data_en=1 data_in=01010101 data_out=01010101
+At time 3 data_en=1 data_in=10101010 data_out=10101010
+TEST PASSED
+Simulation complete via $finish(1) at time 3 NS + 0
+./driver_test.v:40     $finish;
+xcelium> exit
+TOOL:	xrun	23.09-s013: Exiting on May 06, 2026 at 12:31:12 -03  (total: 00:00:01)

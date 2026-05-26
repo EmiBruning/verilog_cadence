@@ -1,0 +1,15 @@
+//
+// File created by:  xrun
+// Do not modify this file
+
+s1::(08May2026:18:46:18):( xrun -f filelist.txt -access rwc )
+s2::(08May2026:18:47:47):( xrun -f filelist.txt -access rwc )
+s3::(08May2026:18:48:17):( xrun -f filelist.txt -access rwc )
+s4::(08May2026:18:49:17):( xrun -f filelist.txt -access rwc )
+s5::(08May2026:18:49:37):( xrun -f filelist.txt -access rwc )
+s6::(08May2026:18:49:54):( xrun -f filelist.txt -access rwc )
+s7::(08May2026:18:51:36):( xrun -f filelist.txt -access rwc )
+s8::(08May2026:18:52:35):( xrun alu.v alu_test.v )
+s9::(08May2026:18:53:08):( xrun -f filelist.txt )
+s10::(08May2026:18:53:19):( xrun -f filelist.txt -acess rwc )
+s11::(08May2026:18:53:30):( xrun -f filelist.txt -access rwc )
